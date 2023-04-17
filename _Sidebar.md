@@ -1,0 +1,12 @@
+- [Home](https://github.com/mtanksl/OpenTibia/wiki)
+- What is done?
+  - [In-game command list](https://github.com/mtanksl/OpenTibia/wiki/command-list)
+  - [Spells list](https://github.com/mtanksl/OpenTibia/wiki/spells-list)
+  - [Runes list](https://github.com/mtanksl/OpenTibia/wiki/runes-list)
+- How it works?
+  - [Outgoing packet](https://github.com/mtanksl/OpenTibia/wiki/outgoing-packet)
+  - [Command](https://github.com/mtanksl/OpenTibia/wiki/command)
+  - [Command handler](https://github.com/mtanksl/OpenTibia/wiki/command-handler)
+  - [Event handler](https://github.com/mtanksl/OpenTibia/wiki/event-handler)
+  - [Script](https://github.com/mtanksl/OpenTibia/wiki/script)
+  - [Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)
