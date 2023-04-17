@@ -1,8 +1,10 @@
-#Introduction
+# Introduction
 
 Before starting the server, all the classes that implement `Script` are loaded. This is when the pipeline order is set.
 
 # Example
+
+Let's attach a new `Command Handler` to the pipeline.
 
 ```cs
 public class PlayerSayScripts : IScript
