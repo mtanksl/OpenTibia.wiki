@@ -4,7 +4,7 @@ Every game object (item, monster, npc and player) can have some `Behaviour` atta
 
 # Example
 
-Let the monster talk something, if any player is nearby, every 30 seconds.
+Let the monster talk something every 30 seconds (approximately).
 
 ```cs
 public class CreatureTalkBehaviour : Behaviour

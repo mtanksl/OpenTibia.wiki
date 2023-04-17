@@ -7,7 +7,7 @@ Before starting the server, all the classes that implement `Script` are loaded. 
 Let's attach a new `Command Handler` to the pipeline.
 
 ```cs
-public class PlayerSayScripts : IScript
+public class PlayerSayScripts : Script
 {
     public void Start(Server server)
     {
