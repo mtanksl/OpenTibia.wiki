@@ -1,3 +1,5 @@
+# In-game command list
+
 - /a `n` - Jumps n tiles
 - /up - Goes up one floor
 - /down - Goes down one floor
