@@ -16,7 +16,7 @@ The server architecture is the following:
 
 *[Commands](https://github.com/mtanksl/OpenTibia/wiki/command)* abstract away how and which clients needs to receive this information. 
 
-Commands can be intercepted and changed as they pass throw a pipeline of *[Command Handlers](https://github.com/mtanksl/OpenTibia/wiki/command-handler)* before executing.
+Commands can be intercepted and changed as they pass through a pipeline of *[Command Handlers](https://github.com/mtanksl/OpenTibia/wiki/command-handler)* before executing.
 
 Commands may generate events, which can be listened by *[Event Handlers](https://github.com/mtanksl/OpenTibia/wiki/event-handler)*.
 

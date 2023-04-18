@@ -1,6 +1,6 @@
 # Introduction
 
-`Commands` can be intercepted and changed as they pass throw a pipeline of `Command Handlers` before executing.
+`Commands` can be intercepted and changed as they pass through a pipeline of `Command Handlers` before executing.
 
 # Example
 
