@@ -10,3 +10,4 @@
   - [Event handler](https://github.com/mtanksl/OpenTibia/wiki/event-handler)
   - [Script](https://github.com/mtanksl/OpenTibia/wiki/script)
   - [Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)
+  - [Promise](https://github.com/mtanksl/OpenTibia/wiki/promise)

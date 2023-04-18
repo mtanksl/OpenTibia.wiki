@@ -23,3 +23,5 @@ Commands may generate events, which can be listened by *[Event Handlers](https:/
 Before starting the server, all the classes that implement *[Script](https://github.com/mtanksl/OpenTibia/wiki/script)* are loaded. This is when the pipeline order is set.
 
 Every game object (item, monster, npc and player) can have some *[Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)* attached to it. Behaviour is like Unity's Component. 
+
+[*Promises*](https://github.com/mtanksl/OpenTibia/wiki/promise) are used to represent asynchronous operation.
