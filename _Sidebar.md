@@ -8,6 +8,7 @@
   - [Command](https://github.com/mtanksl/OpenTibia/wiki/command)
   - [Command handler](https://github.com/mtanksl/OpenTibia/wiki/command-handler)
   - [Event handler](https://github.com/mtanksl/OpenTibia/wiki/event-handler)
+  - [Pipeline](https://github.com/mtanksl/OpenTibia/wiki/pipeline)
   - [Script](https://github.com/mtanksl/OpenTibia/wiki/script)
   - [Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)
   - [Promise](https://github.com/mtanksl/OpenTibia/wiki/promise)

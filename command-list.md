@@ -14,3 +14,5 @@
 - /kick `player_name` - Kicks player
 - /me `n` - Display nth magic effect
 - /pe `n` - Display nth projectile effect
+- #b `message` - Broadcast
+- #d `message` - Channel broadcast

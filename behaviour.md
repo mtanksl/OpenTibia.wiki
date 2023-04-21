@@ -16,6 +16,14 @@ public class CreatureTalkBehaviour : Behaviour
         this.sentences = sentences;
     }
 
+    public override bool IsUnique
+    {
+        get
+        {
+            return true;
+        }
+    }
+
     private Creature creature;
 
     private Guid token;
@@ -40,7 +48,7 @@ public class CreatureTalkBehaviour : Behaviour
                 .Where(p => creature.Tile.Position.CanHearSay(p.Tile.Position) )
                 .FirstOrDefault();
 
-            if (target == null)
+            if (target != null)
             {
                 talkCooldown = DateTime.UtcNow.AddSeconds(30);
 
