@@ -10,8 +10,8 @@ Commands may generate `Events` (blue) using `Context.Current.AddEvent` method.
 
 # Login example
 
-![Login](/login.png)
+[[/login.png|Login]]
 
 # Logout example
 
-![Login](/logout.png)
+[[/logout.png|Logout]]
