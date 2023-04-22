@@ -44,20 +44,9 @@ public class CreatureTalkBehaviour : Behaviour
     {
         if (DateTime.UtcNow > talkCooldown)
         {
-            var target = Context.Server.GameObjects.GetPlayers()
-                .Where(p => creature.Tile.Position.CanHearSay(p.Tile.Position) )
-                .FirstOrDefault();
+            talkCooldown = DateTime.UtcNow.AddSeconds(30);
 
-            if (target != null)
-            {
-                talkCooldown = DateTime.UtcNow.AddSeconds(30);
-
-                return Context.AddCommand(new ShowTextCommand(creature, TalkType.MonsterSay, Context.Server.Randomization.Take(sentences) ) );
-            }
-            else
-            {
-                talkCooldown = DateTime.UtcNow.AddSeconds(30);
-            }
+            return Context.AddCommand(new ShowTextCommand(creature, TalkType.MonsterSay, Context.Server.Randomization.Take(sentences) ) );
         }
 
         return Promise.Completed;

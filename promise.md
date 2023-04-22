@@ -11,9 +11,7 @@ For performance reasons and for simplicity. Promise is lighter and simpler. When
 ```cs
 //...
 
-int executeAfterMilliseconds = 10000; // 10 seconds
-
-Promise.Delay("CancellationKey", executeAfterMilliseconds).Then( () =>
+Promise.Delay("CancellationKey", TimeSpan.FromSeconds(10) ).Then( () =>
 {
 	//...
 
@@ -28,7 +26,7 @@ public async Promise SomeMethod()
 {
 	//...
 
-	await Promise.Delay("CancellationKey", 10000);
+	await Promise.Delay("CancellationKey", TimeSpan.FromSeconds(10) );
 
 	//...
 }
