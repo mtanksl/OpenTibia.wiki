@@ -12,6 +12,7 @@
 - /n `npc_name` - Creates a NPC
 - /r - Destroys a monster or a NPC
 - /kick `player_name` - Kicks player
+- /ghost - Invisible
 - /me `n` - Display nth magic effect
 - /pe `n` - Display nth projectile effect
 - #b `message` - Broadcast
