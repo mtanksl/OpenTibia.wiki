@@ -22,7 +22,7 @@ public class ShowMagicEffectCommand : Command
 
     public override Promise Execute()
     {
-        foreach (var observer in Context.Server.GameObjects.GetPlayers() )
+        foreach (var observer in Context.Server.Map.GetObservers(Position).OfType<Player>() )
         {
             if (observer.Tile.Position.CanSee(Position) )
             {

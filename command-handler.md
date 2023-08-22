@@ -11,7 +11,7 @@ public class DisplayMagicEffectHandler : CommandHandler<PlayerSayCommand>
 {
     public override Promise Handle(Func<Promise> next, PlayerSayCommand command)
     {
-        if (command.Message.StartsWith("/me ") && int.TryParse(command.Message.Substring(4), out int id) && id >= 1 && id <= 70)
+        if (command.Message.StartsWith("/me ") && int.TryParse(command.Message.Substring(4), out int id) && id >= 1 && id <= 70 && command.Player.Vocation == Vocation.Gamemaster)
         {
             return Context.AddCommand(new ShowMagicEffectCommand(command.Player.Tile.Position, (MagicEffectType)id) );
         }

@@ -9,11 +9,11 @@ Let's listen to the `PlayerLoginEventArgs`, which occurs when any player logs in
 ```cs
 public class PlayerLoginScripts : Script
 {
-    private Guid token;
+    private Guid playerLogin;
 
     public override void Start(Server server)
     {
-        token = server.EventHandlers.Subscribe<PlayerLoginEventArgs>( (context, e) =>
+        playerLogin = server.EventHandlers.Subscribe<PlayerLoginEventArgs>( (context, e) =>
         {
             server.Logger.WriteLine(e.Player.Name + " login.", LogLevel.Information);
 
@@ -23,7 +23,7 @@ public class PlayerLoginScripts : Script
 
     public override void Stop(Server server)
     {
-        server.EventHandlers.Unsubscribe<PlayerLoginEventArgs>(token);
+        server.EventHandlers.Unsubscribe<PlayerLoginEventArgs>(playerLogin);
     }
 }
 ```

@@ -11,7 +11,7 @@ public class PlayerSayScripts : Script
 {
     public void Start(Server server)
     {
-        server.CommandHandlers.Add(new DisplayMagicEffectHandler() );
+        Context.Server.CommandHandlers.AddCommandHandler(new DisplayMagicEffectHandler() );
 
         // The order is important
     }

@@ -9,52 +9,41 @@ Let the monster talk something every 30 seconds (approximately).
 ```cs
 public class CreatureTalkBehaviour : Behaviour
 {
+    private TalkType talkType;
+
     private string[] sentences;
 
-    public CreatureTalkBehaviour(string[] sentences)
+    public CreatureTalkBehaviour(TalkType talkType, string[] sentences)
     {
+        this.talkType = talkType;
+
         this.sentences = sentences;
     }
 
-    public override bool IsUnique
+    private Guid globalTick;
+
+    public override void Start()
     {
-        get
+        Creature creature = (Creature)GameObject;
+
+        DateTime lastTalk = DateTime.MinValue;
+
+        globalTick = Context.Server.EventHandlers.Subscribe<GlobalTickEventArgs>( (context, e) =>
         {
-            return true;
-        }
-    }
+            if (DateTime.UtcNow > lastTalk)
+            {
+                lastTalk = DateTime.UtcNow.Add(TimeSpan.FromSeconds(30) );
 
-    private Creature creature;
+                return Context.AddCommand(new ShowTextCommand(creature, talkType, Context.Server.Randomization.Take(sentences) ) );
+            }
 
-    private Guid token;
-
-    public override void Start(Server server)
-    {
-        creature = (Creature)GameObject;
-
-        token = Context.Server.EventHandlers.Subscribe<GlobalCreatureThinkEventArgs>( (context, e) =>
-        {
-            return Update();
+            return Promise.Completed;
         } );
     }
 
-    private DateTime talkCooldown;
-
-    private Promise Update()
+    public override void Stop()
     {
-        if (DateTime.UtcNow > talkCooldown)
-        {
-            talkCooldown = DateTime.UtcNow.AddSeconds(30);
-
-            return Context.AddCommand(new ShowTextCommand(creature, TalkType.MonsterSay, Context.Server.Randomization.Take(sentences) ) );
-        }
-
-        return Promise.Completed;
-    }
-
-    public override void Stop(Server server)
-    {
-        Context.Server.EventHandlers.Unsubscribe<GlobalCreatureThinkEventArgs>(token);
+        Context.Server.EventHandlers.Unsubscribe<GlobalTickEventArgs>(globalTick);
     }
 }
 ```

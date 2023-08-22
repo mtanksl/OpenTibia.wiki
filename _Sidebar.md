@@ -11,4 +11,5 @@
   - [Pipeline](https://github.com/mtanksl/OpenTibia/wiki/pipeline)
   - [Script](https://github.com/mtanksl/OpenTibia/wiki/script)
   - [Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)
+  - [GameObjectScript](https://github.com/mtanksl/OpenTibia/wiki/gameObjectScript)
   - [Promise](https://github.com/mtanksl/OpenTibia/wiki/promise)

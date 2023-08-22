@@ -24,4 +24,6 @@ Before starting the server, all the classes that implement *[Script](https://git
 
 Every game object (item, monster, npc and player) can have some *[Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)* attached to it. Behaviour is like Unity's Component. 
 
+Behaviours can be attached during game object creation, using *[GameObjectScript](https://github.com/mtanksl/OpenTibia/wiki/gameObjectScript)*.
+
 [*Promises*](https://github.com/mtanksl/OpenTibia/wiki/promise) are used to represent asynchronous operation.
