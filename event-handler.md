@@ -11,19 +11,19 @@ public class PlayerLoginScripts : Script
 {
     private Guid playerLogin;
 
-    public override void Start(Server server)
+    public override void Start()
     {
-        playerLogin = server.EventHandlers.Subscribe<PlayerLoginEventArgs>( (context, e) =>
+        playerLogin = Context.Server.EventHandlers.Subscribe<PlayerLoginEventArgs>( (context, e) =>
         {
-            server.Logger.WriteLine(e.Player.Name + " login.", LogLevel.Information);
+            Context.Server.Logger.WriteLine(e.Player.Name + " login.", LogLevel.Information);
 
             return Promise.Completed;
         } );
     }
 
-    public override void Stop(Server server)
+    public override void Stop()
     {
-        server.EventHandlers.Unsubscribe<PlayerLoginEventArgs>(playerLogin);
+        Context.Server.EventHandlers.Unsubscribe<PlayerLoginEventArgs>(playerLogin);
     }
 }
 ```

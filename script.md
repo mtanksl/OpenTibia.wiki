@@ -9,14 +9,14 @@ Let's attach a new `Command Handler` to the pipeline.
 ```cs
 public class PlayerSayScripts : Script
 {
-    public void Start(Server server)
+    public void Start()
     {
         Context.Server.CommandHandlers.AddCommandHandler(new DisplayMagicEffectHandler() );
 
         // The order is important
     }
 
-    public void Stop(Server server)
+    public void Stop()
     {
             
     }
