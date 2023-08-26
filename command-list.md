@@ -12,6 +12,8 @@
 - /n `npc_name` - Create a NPC
 - /r - Destroy monster, NPC or item
 - /kick `player_name` - Kick player
+- /ban `player_name` - Ban player
+- /unban `player_name` - UnBan player
 - /ghost - Invisible
 - /me `n` - Display nth magic effect
 - /pe `n` - Display nth projectile effect
