@@ -26,4 +26,6 @@ Every game object (item, monster, npc and player) can have some *[Behaviour](htt
 
 Behaviours can be attached during game object creation, using *[GameObjectScript](https://github.com/mtanksl/OpenTibia/wiki/gameObjectScript)*.
 
+You can use *Lua scripts* to extend any funcionality you want. See [npc scripting](https://github.com/mtanksl/OpenTibia/wiki/npc-scripting) for examples and [Lua 5.4](https://www.lua.org/manual/5.4) for the reference manual.
+
 [*Promises*](https://github.com/mtanksl/OpenTibia/wiki/promise) are used to represent asynchronous operation.
