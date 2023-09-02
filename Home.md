@@ -28,6 +28,6 @@ Behaviours can be attached during game object creation, using *[GameObjectScript
 
 You can use Lua scripts to extend any funcionality you want. See [NPC scripts](https://github.com/mtanksl/OpenTibia/wiki/lua-npc-scripts) for examples and [Lua 5.4](https://www.lua.org/manual/5.4) for the reference manual.
 
-You can also add some breakpoints and debug those Lua scripts using the ZeroBrane Studio IDE. See [How to debug scripts](https://github.com/mtanksl/OpenTibia/wiki/how-to-debug-lua-scripts) for more info.
+You can also add some breakpoints and debug those Lua scripts using the ZeroBrane Studio IDE. See [How to debug scripts](https://github.com/mtanksl/OpenTibia/wiki/how-to-debug) for more info.
 
 [*Promises*](https://github.com/mtanksl/OpenTibia/wiki/promise) are used to represent asynchronous operation.
