@@ -13,3 +13,6 @@
   - [Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)
   - [GameObjectScript](https://github.com/mtanksl/OpenTibia/wiki/gameObjectScript)
   - [Promise](https://github.com/mtanksl/OpenTibia/wiki/promise)
+- Lua scripts
+  - [NPC scripts](https://github.com/mtanksl/OpenTibia/wiki/lua-npc-scripts)
+  - [How to debug scripts](https://github.com/mtanksl/OpenTibia/wiki/lua-how-to-debug)

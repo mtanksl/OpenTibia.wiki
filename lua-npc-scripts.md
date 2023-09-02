@@ -1,6 +1,6 @@
 # Introduction
 
-You can use *Lua scripts* to extend any funcionality you want.
+You can use Lua scripts to extend any funcionality you want.
 
 # Example
 

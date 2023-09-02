@@ -22,10 +22,12 @@ Commands may generate events, which can be listened by *[Event Handlers](https:/
 
 Before starting the server, all the classes that implement *[Script](https://github.com/mtanksl/OpenTibia/wiki/script)* are loaded. This is when the pipeline order is set.
 
-Every game object (item, monster, npc and player) can have some *[Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)* attached to it. Behaviour is like Unity's Component. 
+Every game object (item, monster, NPC and player) can have some *[Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)* attached to it. Behaviour is like Unity's Component. 
 
 Behaviours can be attached during game object creation, using *[GameObjectScript](https://github.com/mtanksl/OpenTibia/wiki/gameObjectScript)*.
 
-You can use *Lua scripts* to extend any funcionality you want. See [npc scripting](https://github.com/mtanksl/OpenTibia/wiki/npc-scripting) for examples and [Lua 5.4](https://www.lua.org/manual/5.4) for the reference manual.
+You can use Lua scripts to extend any funcionality you want. See [NPC scripts](https://github.com/mtanksl/OpenTibia/wiki/lua-npc-scripts) for examples and [Lua 5.4](https://www.lua.org/manual/5.4) for the reference manual.
+
+You can also add some breakpoints and debug those Lua scripts using the ZeroBrane Studio IDE. See [How to debug scripts](https://github.com/mtanksl/OpenTibia/wiki/how-to-debug-lua-scripts) for more info.
 
 [*Promises*](https://github.com/mtanksl/OpenTibia/wiki/promise) are used to represent asynchronous operation.
