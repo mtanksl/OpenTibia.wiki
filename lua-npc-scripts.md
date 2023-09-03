@@ -29,7 +29,7 @@ public class NpcScript : GameObjectScript<string, Npc>
 }
 ```
 
-The `ScriptingConversationStrategy` than loads `\data\npcs\lib\npc.lua` and `\data\npcs\scripts\default.lua` files.
+The `ScriptingConversationStrategy` than loads `\data\lib\lib.lua`, `\data\npcs\lib\lib.lua` and `\data\npcs\scripts\default.lua` files.
 
 ```lua
 local say = topic:new()
