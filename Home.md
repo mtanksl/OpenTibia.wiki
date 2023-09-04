@@ -16,9 +16,11 @@ The server architecture is the following:
 
 *[Commands](https://github.com/mtanksl/OpenTibia/wiki/command)* abstract away how and which clients needs to receive this information. 
 
+Commands may generate events, which can be listened by *[Event Handlers](https://github.com/mtanksl/OpenTibia/wiki/event-handler)*.
+
 Commands can be intercepted and changed as they pass through a *[Pipeline](https://github.com/mtanksl/OpenTibia/wiki/pipeline)* of *[Command Handlers](https://github.com/mtanksl/OpenTibia/wiki/command-handler)* before executing.
 
-Commands may generate events, which can be listened by *[Event Handlers](https://github.com/mtanksl/OpenTibia/wiki/event-handler)*.
+Some command handlers have support for *[Plugins](https://github.com/mtanksl/OpenTibia/wiki/plugin)*.
 
 Before starting the server, all the classes that implement *[Script](https://github.com/mtanksl/OpenTibia/wiki/script)* are loaded. This is when the pipeline order is set.
 

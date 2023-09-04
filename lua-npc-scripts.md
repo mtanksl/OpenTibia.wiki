@@ -17,19 +17,29 @@ public class NpcScript : GameObjectScript<string, Npc>
         }
     }
 
+    private Dictionary<Npc, DialoguePlugin> plugins = new Dictionary<Npc, DialoguePlugin>(); // Note: Use Context.Server.Plugins.GetDialoguePlugin() to manage object lifecycle
+
     public override void Start(Npc npc)
     {
-        Context.Server.GameObjectComponents.AddComponent(npc, new NpcThinkBehaviour(new ScriptingConversationStrategy("default.lua"), new RandomWalkStrategy(2) ) );
+        DialoguePlugin plugin = new LuaScriptingDialoguePlugin("data/plugins/npcs/default.lua"); 
+
+        plugin.Start();
+
+        plugins.Add(npc, plugin);
+
+        Context.Server.GameObjectComponents.AddComponent(npc, new NpcThinkBehaviour(plugin, new RandomWalkStrategy(2) ) );
     }
 
     public override void Stop(Npc npc)
     {
+        plugins[npc].Stop()
 
+        plugins.Remove(npc);
     }
 }
 ```
 
-The `ScriptingConversationStrategy` than loads `\data\lib\lib.lua`, `\data\npcs\lib\lib.lua` and `\data\npcs\scripts\default.lua` files.
+The `LuaScriptingDialoguePlugin` than loads `\data\plugins\lib.lua`, `\data\plugins\npcs\lib.lua` and `\data\plguins\npcs\default.lua` files.
 
 ```lua
 local say = topic:new()

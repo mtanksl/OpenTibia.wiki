@@ -4,7 +4,7 @@
 1. Launch the IDE.
 1. Click `Menu > Project > Start Debugger Server`.
 1. Click `Menu > Project > Project Directory > Start Debugger Server > Choose...` and select `\mtanksl.OpenTibia.GameData\data\`.
-1. Open `\npcs\lib\npc.lua` in the project window, for example.
+1. Open `\plugins\npcs\lib.lua` in the project window, for example.
 1. Insert the function `debugger.start()` inside the function `npchandler:onsay(npc, player, message)`, for example.
 1. Add breakpoints.
 1. Run the server.

@@ -6,9 +6,10 @@
 - How it works?
   - [Outgoing packet](https://github.com/mtanksl/OpenTibia/wiki/outgoing-packet)
   - [Command](https://github.com/mtanksl/OpenTibia/wiki/command)
-  - [Command handler](https://github.com/mtanksl/OpenTibia/wiki/command-handler)
-  - [Event handler](https://github.com/mtanksl/OpenTibia/wiki/event-handler)
   - [Pipeline](https://github.com/mtanksl/OpenTibia/wiki/pipeline)
+  - [Command handler](https://github.com/mtanksl/OpenTibia/wiki/command-handler)
+  - [Plugin](https://github.com/mtanksl/OpenTibia/wiki/plugin)
+  - [Event handler](https://github.com/mtanksl/OpenTibia/wiki/event-handler)
   - [Script](https://github.com/mtanksl/OpenTibia/wiki/script)
   - [Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)
   - [GameObjectScript](https://github.com/mtanksl/OpenTibia/wiki/gameObjectScript)
