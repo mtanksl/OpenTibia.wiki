@@ -39,7 +39,7 @@ public class NpcScript : GameObjectScript<string, Npc>
 }
 ```
 
-The `LuaScriptingDialoguePlugin` than loads `\data\plugins\lib.lua`, `\data\plugins\npcs\lib.lua` and `\data\plguins\npcs\default.lua` files.
+The `LuaScriptingDialoguePlugin` than loads `\data\plugins\lib.lua`, `\data\plugins\npcs\lib.lua` and `\data\plugins\npcs\default.lua` files.
 
 ```lua
 local say = topic:new()
