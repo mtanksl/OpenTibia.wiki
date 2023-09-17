@@ -2,6 +2,9 @@
 
 1. Download [ZeroBrane Studio IDE](https://studio.zerobrane.com).
 1. Launch the IDE.
+1. Click `Menu > Edit > Preferences > Settings: User`.
+1. Add a line with `editor.autoactivate = true`.
+1. Relaunch the IDE.
 1. Click `Menu > Project > Start Debugger Server`.
 1. Click `Menu > Project > Project Directory > Start Debugger Server > Choose...` and select `\mtanksl.OpenTibia.GameData\data\`.
 1. Open `\plugins\npcs\lib.lua` in the project window, for example.

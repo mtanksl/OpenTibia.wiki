@@ -17,3 +17,4 @@
 - Lua scripts
   - [NPC scripts](https://github.com/mtanksl/OpenTibia/wiki/lua-npc-scripts)
   - [How to debug scripts](https://github.com/mtanksl/OpenTibia/wiki/lua-how-to-debug)
+  - [How to add autocomplete](https://github.com/mtanksl/OpenTibia/wiki/lua-how-to-add-autocomplete)
