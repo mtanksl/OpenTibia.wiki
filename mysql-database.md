@@ -1,8 +1,8 @@
 # Introduction
 
-Edit the `\server\config.lua` file to set the database type to `mysql`. Then set the host, port, user, password and name.
+Edit the `\mtanksl.OpenTibia.GameData\data\server\config.lua` file to set the database type to `mysql`. Then set the host, port, user, password and name.
 
-The DDL file is in `\mtanksl.OpenTibia\mtanksl.OpenTibia.Data.MySql\structure.sql`.
+The DDL file is in `\mtanksl.OpenTibia.Data.MySql\structure.sql`.
 
 # Example
 

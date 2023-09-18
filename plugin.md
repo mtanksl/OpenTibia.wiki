@@ -4,7 +4,7 @@ Some command handlers have support for `Plugins`.
 
 # Example
 
-Let's configure a new lua script handler for when the player uses the item 1740 (chest). Open `\data\plugins\config.lua`.
+Let's configure a new lua script handler for when the player uses the item 1740 (chest). Open `\mtanksl.OpenTibia.GameData\data\plugins\config.lua`.
 
 ```lua
 plugins = {
@@ -16,7 +16,7 @@ plugins = {
 }
 ```
 
-And then open `\data\plugins\actions\use.lua`.
+And then open `\mtanksl.OpenTibia.GameData\data\plugins\actions\use.lua`.
 
 ```lua
 function onuseitem(player, item)
