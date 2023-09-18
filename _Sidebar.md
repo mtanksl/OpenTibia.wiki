@@ -1,4 +1,8 @@
 - [Home](https://github.com/mtanksl/OpenTibia/wiki)
+- Configuration
+  - [Config.lua](https://github.com/mtanksl/OpenTibia/wiki/config)
+  - [Using Sqlite database](https://github.com/mtanksl/OpenTibia/wiki/sqlite-database)
+  - [Using MySQL database](https://github.com/mtanksl/OpenTibia/wiki/mysql-database)
 - What is done?
   - [In-game command list](https://github.com/mtanksl/OpenTibia/wiki/command-list)
   - [Spells list](https://github.com/mtanksl/OpenTibia/wiki/spells-list)

@@ -1,3 +1,9 @@
+# Configuration
+
+See [Config.lua](https://github.com/mtanksl/OpenTibia/wiki/config) to configure which database to use and to configure the login and game server's binding port.
+
+You can use [Sqlite database](https://github.com/mtanksl/OpenTibia/wiki/sqlite-database) or [MySQL database](https://github.com/mtanksl/OpenTibia/wiki/mysql-database).
+
 # What is done?
 
 A lot of the elementary stuff is implemented, such as Tibia and Open Tibia's file format interpreters (.dat, .otb, .otbm, .pic, .spr), TCP socket management for login and game servers, packets and communication protocol (with RSA, Xtea, Adler32), task scheduler thread, main game dispatcher thread, the base objects, the base structures, etc. 
@@ -16,9 +22,9 @@ The server architecture is the following:
 
 *[Commands](https://github.com/mtanksl/OpenTibia/wiki/command)* abstract away how and which clients needs to receive this information. 
 
-Commands may generate events, which can be listened by *[Event Handlers](https://github.com/mtanksl/OpenTibia/wiki/event-handler)*.
-
 Commands can be intercepted and changed as they pass through a *[Pipeline](https://github.com/mtanksl/OpenTibia/wiki/pipeline)* of *[Command Handlers](https://github.com/mtanksl/OpenTibia/wiki/command-handler)* before executing.
+
+Commands may generate events, which can be listened by *[Event Handlers](https://github.com/mtanksl/OpenTibia/wiki/event-handler)*.
 
 Some command handlers have support for *[Plugins](https://github.com/mtanksl/OpenTibia/wiki/plugin)*.
 
