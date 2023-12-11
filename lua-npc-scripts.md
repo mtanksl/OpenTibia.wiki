@@ -17,29 +17,24 @@ public class NpcScript : GameObjectScript<string, Npc>
         }
     }
 
-    private Dictionary<Npc, DialoguePlugin> plugins = new Dictionary<Npc, DialoguePlugin>(); // Note: Use Context.Server.Plugins.GetDialoguePlugin() to manage object lifecycle
-
     public override void Start(Npc npc)
     {
-        DialoguePlugin plugin = new LuaScriptingDialoguePlugin("data/plugins/npcs/default.lua"); 
+        DialoguePlugin dialoguePlugin = Context.Server.Plugins.GetDialoguePlugin(npc.Name);
 
-        plugin.Start();
-
-        plugins.Add(npc, plugin);
-
-        Context.Server.GameObjectComponents.AddComponent(npc, new NpcThinkBehaviour(plugin, new RandomWalkStrategy(2) ) );
+        if (dialoguePlugin != null)
+        {
+            Context.Server.GameObjectComponents.AddComponent(npc, new NpcThinkBehaviour(dialoguePlugin, new RandomWalkStrategy(2) ) );
+        }
     }
 
     public override void Stop(Npc npc)
     {
-        plugins[npc].Stop()
 
-        plugins.Remove(npc);
     }
 }
 ```
 
-The `LuaScriptingDialoguePlugin` than loads `\mtanksl.OpenTibia.GameData\data\plugins\lib.lua`, `\mtanksl.OpenTibia.GameData\data\plugins\npcs\lib.lua` and `\mtanksl.OpenTibia.GameData\data\plugins\npcs\default.lua` files.
+The `Context.Server.Plugins.GetDialoguePlugin` initializes the `LuaScriptingDialoguePlugin` that loads `\mtanksl.OpenTibia.GameData\data\plugins\lib.lua`, `\mtanksl.OpenTibia.GameData\data\plugins\npcs\lib.lua` and `\mtanksl.OpenTibia.GameData\data\plugins\npcs\{fileName}.lua` files.
 
 ```lua
 local say = topic:new()

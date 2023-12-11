@@ -1,6 +1,6 @@
 # Introduction
 
-`Commands` may generate events, which can be listened by `Event Handlers`.
+`Commands` may generate `events`, which can be listened by `Event Handlers`. 
 
 # Example
 

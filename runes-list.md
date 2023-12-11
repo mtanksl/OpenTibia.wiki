@@ -1,24 +1,29 @@
 # Runes list
 
-- Poison field
-- Poison bomb
-- Poison wall
-- Fire field
-- Fire bomb
-- Fire wall
-- Energy field
-- Energy bomb
-- Energy wall
+- Cure Poison
+- Intense Healing
+- Ultimate Healing
+- Light Magic Missile
+- Heavy Magic Missile
+- Stalagmite
+- Icicle
+- Sudden Death
+- Poison Field
+- Poison Bomb
+- Poison Wall
+- Fire Field
+- Fire Bomb
+- Fire Wall
+- Energy Field
+- Energy Bomb
+- Energy Wall
 - Fireball
-- Great fireball
+- Great Fireball
+- Avalanche
+- Thunderstorm
+- Stone Shower
 - Explosion
-- Magic wall
-- Wild growth
-- Cure poison
-- Intense healing
-- Ultimate healing
-- Light magic missile
-- Heavy magic missile
-- Sudden death
+- Magic Wall
+- Wild Growth
 
 Notes: Formulas are based on Tibia Wiki and RealOTS. Not perfect, but it serves as an inspiration for now.

@@ -20,15 +20,19 @@ The server architecture is the following:
 
 *Packets* are the primary unity. *Incoming packets* wrap the intent of the client and *[Outgoing packets](https://github.com/mtanksl/OpenTibia/wiki/outgoing-packet)* wrap all the information of a server change that the client needs to receive in order to keep in sync. 
 
-*[Commands](https://github.com/mtanksl/OpenTibia/wiki/command)* abstract away how and which clients needs to receive this information. Commands can be intercepted and changed as they pass through a *[Pipeline](https://github.com/mtanksl/OpenTibia/wiki/pipeline)* of *[Command Handlers](https://github.com/mtanksl/OpenTibia/wiki/command-handler)* before executing. Commands may generate *events*, which can be listened by *[Event Handlers](https://github.com/mtanksl/OpenTibia/wiki/event-handler)*. 
+*[Commands](https://github.com/mtanksl/OpenTibia/wiki/command)* abstract away how and which clients needs to receive this information. 
+
+Commands can be intercepted and changed as they pass through a *[Pipeline](https://github.com/mtanksl/OpenTibia/wiki/pipeline)* of *[Command Handlers](https://github.com/mtanksl/OpenTibia/wiki/command-handler)* before executing. 
+
+Commands may generate *events*, which can be listened by *[Event Handlers](https://github.com/mtanksl/OpenTibia/wiki/event-handler)*. 
+
+Some command handlers and some event handlers have support for *[Plugins](https://github.com/mtanksl/OpenTibia/wiki/plugin)*.
 
 Before starting the server, all the classes that implement *[Script](https://github.com/mtanksl/OpenTibia/wiki/script)* are loaded. This is when the pipeline order is set.
 
 Every game object (item, monster, NPC and player) can have some *[Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)* attached to it. Behaviour is like Unity's Component. 
 
 Behaviours can be attached during game object creation, using *[GameObjectScript](https://github.com/mtanksl/OpenTibia/wiki/gameObjectScript)*.
-
-Some command handlers and some event handlers have support for *[Plugins](https://github.com/mtanksl/OpenTibia/wiki/plugin)*.
 
 [*Promises*](https://github.com/mtanksl/OpenTibia/wiki/promise) are used to represent asynchronous operation.
 

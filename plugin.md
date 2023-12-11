@@ -1,6 +1,6 @@
 # Introduction
 
-Some command handlers have support for `Plugins`.
+Some command handlers and some event handlers have support for `Plugins`.
 
 # Example
 

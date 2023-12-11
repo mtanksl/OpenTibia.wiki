@@ -9,9 +9,11 @@ The server IP, port and world's name are set in the database's `Worlds` table.
 ```lua
 server = {
 	login = {
+		...
 		port = 7171
 	},
 	game = {
+		...
 		port = 7172,
 		maxplayers = 1000
 	},		
