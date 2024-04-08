@@ -17,6 +17,7 @@
 - exura san - Healing
 - exura vita - Healing
 - exura gran mas res - Healing
+- exura sio "`player_name`" - Healing
 - exori mort - Attack
 - exori flam - Attack
 - exori vis - Attack
@@ -75,5 +76,12 @@
 - adori mas tera - Support
 - adori mas vis - Support
 - adori san - Support
+
+## House
+
+- aleta som
+- aleta sio
+- aleta grav
+- alana sio "`player_name`"
 
 Notes: Formulas are based on Tibia Wiki and RealOTS. Not perfect, but it serves as an inspiration for now.
