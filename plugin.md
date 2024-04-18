@@ -134,3 +134,13 @@ public class LightSpellPlugin : SpellPlugin
     }
 }
 ```
+
+# Compiled plugins
+
+You can compile the plugins and let the server load it during startup. 
+
+Take a look at the project `mtanksl.OpenTibia.Plugins`. This is one example that contains ammunition, runes, spells and weapons definitions. 
+
+The compiled plugin must be placed at `\mtanksl.OpenTibia.GameData\data\dlls\[pluginname]\[pluginname].dll` (replace `[pluginname]` with a plugin name).
+
+If not using self registration, the filename parameter in `\mtanksl.OpenTibia.GameData\data\plugins\config.lua` must have the following format `[classname], [pluginname]`  (replace `classname` with the full namespace plus class name and `[pluginname]` with the plugin name).
