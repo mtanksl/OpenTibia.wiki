@@ -8,11 +8,13 @@ Edit the `\mtanksl.OpenTibia.GameData\data\server\config.lua` file to configure 
 server = {
 	login = {
 		...
-		port = 7171
+		port = 7171,
+		...
 	},
 	game = {
 		...
-		port = 7172
+		port = 7172,
+		...
 	},		
 	...
 }
@@ -55,15 +57,18 @@ server = {
 	info = {
 		maxconnections = 1,
 		port = 7173,
-		servername = "MTOTS",
-		ipaddress = "",
-		location = "",
-		url = "",
-		ownername = "",
-		owneremail = "",
-		mapname = "",
-		mapauthor = ""
-	},	
+		public = {
+			servername = "MTOTS",
+			ipaddress = "",
+			port = 7171,
+			location = "",
+			url = "",
+			ownername = "",
+			owneremail = "",
+			mapname = "",
+			mapauthor = ""
+		}
+	},
 	...
 }
 ```
