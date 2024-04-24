@@ -1,10 +1,8 @@
 # Introduction
 
-Edit the `\mtanksl.OpenTibia.GameData\data\server\config.lua` file to configure which database to use and to configure the login and game server's binding port.
+Edit the `\mtanksl.OpenTibia.GameData\data\server\config.lua` file to configure which database to use and to configure the login and game binding port.
 
-The server IP, port and world's name are set in the database's `Worlds` table.
-
-# Example
+# To configure the binding port
 
 ```lua
 server = {
@@ -14,9 +12,58 @@ server = {
 	},
 	game = {
 		...
-		port = 7172,
-		maxplayers = 1000
+		port = 7172
 	},		
+	...
+}
+```
+
+# To configure the message of the day
+
+Note: The message of the day is stored in database's `Motd` table.
+
+```lua
+server = {
+	...
+	motd = "MTOTS - An open Tibia server developed by mtanksl",
+	...
+}
+```
+
+# To configure the ip and port for external access
+
+Note: The server IP, port and world's name are stored in database's `Worlds` table.
+
+```lua
+server = {
+	...
+	worlds = {
+		["Cormaya"] = {
+			ipaddress = "127.0.0.1",
+			port = 7172
+		}
+	},
+	...
+}
+```
+
+# To enable the status protocol
+
+```lua
+server = {
+	...
+	info = {
+		maxconnections = 1,
+		port = 7173,
+		servername = "MTOTS",
+		ipaddress = "",
+		location = "",
+		url = "",
+		ownername = "",
+		owneremail = "",
+		mapname = "",
+		mapauthor = ""
+	},	
 	...
 }
 ```
