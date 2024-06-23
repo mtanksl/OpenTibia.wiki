@@ -7,16 +7,8 @@ You can use Lua scripts to extend any funcionality you want.
 Let's attach a new `Behaviour` to all the npcs.
 
 ```c#
-public class NpcScript : GameObjectScript<string, Npc>
+public class NpcScript : GameObjectScript<Npc>
 {
-    public override string Key
-    {
-        get
-        {
-            return "";
-        }
-    }
-
     public override void Start(Npc npc)
     {
         DialoguePlugin dialoguePlugin = Context.Server.Plugins.GetDialoguePlugin(npc.Name);
@@ -34,7 +26,20 @@ public class NpcScript : GameObjectScript<string, Npc>
 }
 ```
 
-The `Context.Server.Plugins.GetDialoguePlugin` initializes the `LuaScriptingDialoguePlugin` that loads `\mtanksl.OpenTibia.GameData\data\plugins\lib.lua`, `\mtanksl.OpenTibia.GameData\data\plugins\npcs\lib.lua` and `\mtanksl.OpenTibia.GameData\data\plugins\npcs\{fileName}.lua` files.
+Edit the file `\mtanksl.OpenTibia.GameData\data\gameobjectscripts\config.lua`. If the npc's name is not found in the registration list, the empty name is used instead.
+
+```lua
+gameobjectscripts = {
+    ...
+    npcs = {
+        { name = "", filename = "OpenTibia.Game.GameObjectScripts.NpcScript" },
+        ...
+    },
+    ...
+}
+```
+
+The `Context.Server.Plugins.GetDialoguePlugin` initializes the `LuaScriptingDialoguePlugin` that loads `\mtanksl.OpenTibia.GameData\data\lib.lua`, `\mtanksl.OpenTibia.GameData\data\plugins\lib.lua`, `\mtanksl.OpenTibia.GameData\data\plugins\npcs\lib.lua` and `\mtanksl.OpenTibia.GameData\data\plugins\npcs\{fileName}.lua` files.
 
 ```lua
 local say = topic:new()
@@ -65,3 +70,5 @@ function ondequeue(npc, player) handler:ondequeue(npc, player) end
 The `NpcThinkBehaviour` listen to the `Player Say Event` and dispatches the appropriate events to the script.
 
 The script than processes the message and calls back the server with the appropriate actions using the `command.` proxy.
+
+See [Plugin](https://github.com/mtanksl/OpenTibia/wiki/plugin) for more examples.
