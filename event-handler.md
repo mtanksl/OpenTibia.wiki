@@ -23,7 +23,7 @@ public class PlayerLoginScripts : Script
 
     public override void Stop()
     {
-        Context.Server.EventHandlers.Unsubscribe<PlayerLoginEventArgs>(playerLogin);
+        Context.Server.EventHandlers.Unsubscribe(playerLogin);
     }
 }
 ```

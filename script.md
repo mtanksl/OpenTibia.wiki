@@ -22,3 +22,13 @@ public class PlayerSayScripts : Script
     }
 }
 ```
+
+Edit the file `\mtanksl.OpenTibia.GameData\data\scripts\config.lua`. The scripts are loaded according to this registration list order. If the script is not in this list, it is still loaded, but the order is not guaranteed.
+
+```lua
+scripts = {
+    ...
+    { filename = "OpenTibia.Game.Scripts.PlayerSayScripts" },
+    ...
+}
+```

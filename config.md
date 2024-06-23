@@ -6,16 +6,17 @@ Edit the `\mtanksl.OpenTibia.GameData\data\server\config.lua` file to configure 
 
 ```lua
 server = {
+	...
 	login = {
 		...
-		port = 7171,
+		port = 7172,
 		...
 	},
 	game = {
 		...
-		port = 7172,
+		port = 7171,
 		...
-	},		
+	},
 	...
 }
 ```
@@ -27,7 +28,11 @@ Note: The message of the day is stored in database's `Motd` table.
 ```lua
 server = {
 	...
-	motd = "MTOTS - An open Tibia server developed by mtanksl",
+	login = {
+		...
+		motd = "MTOTS - An open Tibia server developed by mtanksl",
+		...
+	},
 	...
 }
 ```
@@ -39,11 +44,15 @@ Note: The server IP, port and world's name are stored in database's `Worlds` tab
 ```lua
 server = {
 	...
-	worlds = {
-		["Cormaya"] = {
-			ipaddress = "127.0.0.1",
-			port = 7172
-		}
+	login = {
+		...
+		worlds = {
+			["Cormaya"] = {
+				ipaddress = IP_ADDRESS,
+				port = GAME_PORT
+			}
+		},
+		...
 	},
 	...
 }
@@ -65,7 +74,7 @@ server = {
 			url = "",
 			ownername = "",
 			owneremail = "",
-			mapname = "",
+			mapname = "map",
 			mapauthor = ""
 		}
 	},

@@ -43,7 +43,7 @@ public class CreatureTalkBehaviour : Behaviour
 
     public override void Stop()
     {
-        Context.Server.EventHandlers.Unsubscribe<GlobalTickEventArgs>(globalTick);
+        Context.Server.EventHandlers.Unsubscribe(globalTick);
     }
 }
 ```
