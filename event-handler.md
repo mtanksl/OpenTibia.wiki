@@ -27,3 +27,9 @@ public class PlayerLoginScripts : Script
     }
 }
 ```
+
+# Global events
+
+You can listen to some global events and react accordingly, for example, `GlobalRealClockTickEventArgs` is fired every 1 minute. `GlobalTibiaClockTickEventArgs` is fired every 1 in-game minute (2.5 seconds). `GlobalTickEventArgs` is fired every 100 milliseconds (10 times in 1 second) and can be used by NPCs and monsters to update its internal state. `GlobalSpawnEventArgs` is fired every 10 seconds. `GlobalEnvironmentLightEventArgs` is fired every 10 seconds. `GlobalPingEventArgs` is fired every 10 seconds.
+
+Note: There is some time imprecision.

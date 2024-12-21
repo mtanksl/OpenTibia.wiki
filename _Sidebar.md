@@ -14,11 +14,11 @@
   - [Command](https://github.com/mtanksl/OpenTibia/wiki/command)
   - [Pipeline](https://github.com/mtanksl/OpenTibia/wiki/pipeline)
   - [Command handler](https://github.com/mtanksl/OpenTibia/wiki/command-handler)
-  - [Event handler](https://github.com/mtanksl/OpenTibia/wiki/event-handler)
   - [Script](https://github.com/mtanksl/OpenTibia/wiki/script)
+  - [Event handler](https://github.com/mtanksl/OpenTibia/wiki/event-handler)
+  - [Plugin](https://github.com/mtanksl/OpenTibia/wiki/plugin)
   - [Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)
   - [GameObjectScript](https://github.com/mtanksl/OpenTibia/wiki/gameObjectScript)
-  - [Plugin](https://github.com/mtanksl/OpenTibia/wiki/plugin)
   - [Promise](https://github.com/mtanksl/OpenTibia/wiki/promise)
 - Lua scripts
   - [NPC scripts](https://github.com/mtanksl/OpenTibia/wiki/lua-npc-scripts)

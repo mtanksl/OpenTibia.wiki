@@ -26,7 +26,7 @@ public class ShowMagicEffectCommand : Command
         {
             if (observer.Tile.Position.CanSee(Position) )
             {
-                Context.AddPacket(observer.Client.Connection, new ShowMagicEffectOutgoingPacket(Position, MagicEffectType) );
+                Context.AddPacket(observer, new ShowMagicEffectOutgoingPacket(Position, MagicEffectType );
             }
         }
 

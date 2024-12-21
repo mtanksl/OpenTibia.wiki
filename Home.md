@@ -24,11 +24,11 @@ The server architecture is the following:
 
 Commands can be intercepted and changed as they pass through a *[Pipeline](https://github.com/mtanksl/OpenTibia/wiki/pipeline)* of *[Command Handlers](https://github.com/mtanksl/OpenTibia/wiki/command-handler)* before executing. 
 
+Before starting the server, all the classes that implement *[Script](https://github.com/mtanksl/OpenTibia/wiki/script)* are loaded. This is when the pipeline order is set.
+
 Commands may generate *events*, which can be listened by *[Event Handlers](https://github.com/mtanksl/OpenTibia/wiki/event-handler)*. 
 
 Some command handlers and some event handlers have support for *[Plugins](https://github.com/mtanksl/OpenTibia/wiki/plugin)*.
-
-Before starting the server, all the classes that implement *[Script](https://github.com/mtanksl/OpenTibia/wiki/script)* are loaded. This is when the pipeline order is set.
 
 Every game object (item, monster, NPC and player) can have some *[Behaviour](https://github.com/mtanksl/OpenTibia/wiki/behaviour)* attached to it. Behaviour is like Unity's Component. 
 
