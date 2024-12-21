@@ -41,3 +41,5 @@ Behaviours can be attached during game object creation, using *[GameObjectScript
 You can use Lua scripts to extend any funcionality you want. See [NPC scripts](https://github.com/mtanksl/OpenTibia/wiki/lua-npc-scripts) for examples and [Lua 5.4](https://www.lua.org/manual/5.4) for the reference manual.
 
 You can also add some breakpoints and debug those Lua scripts using the ZeroBrane Studio IDE. See [How to debug scripts](https://github.com/mtanksl/OpenTibia/wiki/lua-how-to-debug) and [How to add autocomplete](https://github.com/mtanksl/OpenTibia/wiki/lua-how-to-add-autocomplete) for more info.
+
+See [Function list](https://github.com/mtanksl/OpenTibia/wiki/lua-function-list) for all binding functions available.
