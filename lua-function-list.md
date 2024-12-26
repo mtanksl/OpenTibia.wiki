@@ -18,6 +18,7 @@
 - void command.containerreplaceitem(Container container, Item fromItem, Item toItem)
 - void command.creatureaddcondition(Creature target, Condition condition)
 - void command.creatureattackarea(Creature attacker, bool beam, Position center, Offset[] area, ProjectileType? projectileType, MagicEffectType? magicEffectType, Attack attack, Condition condition)
+- void command.creatureattackarea(Creature attacker, bool beam, Position center, Offset[] area, ProjectileType? projectileType, MagicEffectType? magicEffectType, ushort openTibiaId, byte count, Attack attack, Condition condition)
 - void command.creatureattackcreature(Creature attacker, Creature target, Attack attack, Condition condition)
 - void command.creatureremovecondition(Creature creature, ConditionSpecialCondition conditionSpecialCondition)
 - void command.creaturedestroy(Creature creature)
