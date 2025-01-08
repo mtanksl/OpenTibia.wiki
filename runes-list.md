@@ -8,6 +8,8 @@
 - Stalagmite
 - Icicle
 - Sudden Death
+- Soulfire
+- Holy Missile
 - Poison Field
 - Poison Bomb
 - Poison Wall
@@ -23,6 +25,8 @@
 - Thunderstorm
 - Stone Shower
 - Explosion
+- Destroy Field
+- Desintegrate
 - Magic Wall
 - Wild Growth
 

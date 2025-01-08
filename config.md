@@ -125,24 +125,34 @@ server = {
 			maxplayers = 1000,
 			privatenpcsystem = true,
 			learnspellfirst = false,
-			infinitepotions = false,
-			infinitearrows = false,
-			infiniterunes = false,
+			removechargesfrompotions = true,
+			removeweaponammunition = true,
+			removechargesfromrunes = true,
+			removeweaponcharges = true,
 			allowchangeoutfit = true,
 			allowclones = false,
 			oneplayeronlineperaccount = false,
 			replacekickonlogin = false,
-			maxvips = 20,
-			maxvipspremiumaccount = 100,
-			maxdepotitems = 2000,
-			maxdepotitemspremiumaccount = 15000,
+			hotkeyaimbotenabled = true,
+			vipfreelimit = 20,
+			vippremiumlimit = 100,
+			depotfreelimit = 2000,
+			depotpremiumlimit = 15000,
 			kicklostconnectionafterminutes = 1,
 			kickidleplayerafterminutes = 15,
 			monsterdespawnrange = 2,
 			monsterdespawnradius = 50,
+			monsterremoveondespawn = true,
 			lootrate = 1,
-			experiencerate = 1
-		},
+			moneyRate = 1,
+			experiencerate = 1.0,
+			experiencestages = {
+				enabled = false,
+				levels = {
+					{ minlevel = 1, maxlevel = 8, multiplier = 10.0 }
+				}
+			}
+		}
 		...
 	},
 	...

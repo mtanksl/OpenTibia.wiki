@@ -1,5 +1,6 @@
 # Spells list
 
+- exiva "`player_name`" - Support
 - exani tera - Support
 - exani hur up - Support
 - exani hur down - Support
@@ -9,6 +10,8 @@
 - utana vid - Support
 - utani hur - Speed
 - utani gran hur - Speed
+- utani tempo hur - Speed
+- utamo tempo san - Speed
 - utamo vita - Support
 - exana pox - Healing
 - exura - Healing
@@ -22,9 +25,11 @@
 - exori flam - Attack
 - exori vis - Attack
 - exevo flam hur - Attack
+- exevo frigo hur - Attack
 - exevo vis lux - Attack
 - exevo gran vis lux - Attack
 - exevo vis hur - Attack
+- exevo tera hur - Attack
 - exevo gran mas vis - Attack
 - exevo gran mas flam - Attack
 - exevo gran mas tera - Attack
@@ -43,6 +48,8 @@
 - exevo con mort - Support
 - exevo con grav - Support
 - exevo con vis - Support
+- exeta vis - Support
+- exeta con - Support
 - adevo grav pox - Support
 - adori min vis - Support
 - adevo grav flam - Support
