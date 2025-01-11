@@ -34,9 +34,15 @@
 - exevo gran mas flam - Attack
 - exevo gran mas tera - Attack
 - exevo gran mas frigo - Attack
+- exevo mas san - Attack
 - exori mas - Attack
 - exori - Attack
 - exori gran - Attack
+- exori hur - Attack
+- exori con - Attack
+- exori san - Attack
+- exori frigo - Attack
+- exori tera - Attack
 
 ## Conjure 
 
