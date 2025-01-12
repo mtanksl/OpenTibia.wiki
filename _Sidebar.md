@@ -6,7 +6,8 @@
   - [Using MSSQL database](https://github.com/mtanksl/OpenTibia/wiki/mssql-database)
   - [Using InMemory database](https://github.com/mtanksl/OpenTibia/wiki/inmemory-database)
 - What is done?
-  - [In-game command list](https://github.com/mtanksl/OpenTibia/wiki/command-list)
+  - [Gamemaster in-game command list](https://github.com/mtanksl/OpenTibia/wiki/command-list)
+  - [Player in-game command list](https://github.com/mtanksl/OpenTibia/wiki/player-command-list)
   - [Spells list](https://github.com/mtanksl/OpenTibia/wiki/spells-list)
   - [Runes list](https://github.com/mtanksl/OpenTibia/wiki/runes-list)
 - How it works?
