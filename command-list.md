@@ -1,21 +1,22 @@
 # In-game command list
 
 - /a `n` - Jump n tiles
-- /up - Go up one floor
-- /down - Go down one floor
-- /t `town_name` - Go to town
-- /w `waypoint_name` - Go to waypont
-- /goto `player_name` - Go to player
+- /ban `player_name` - Ban player
 - /c `player_name` - Teleport player
+- /down - Go down one floor
+- /ghost - Invisible
+- /goto `player_name` - Go to player
 - /i `item_id` `n` - Create an item with n count
+- /kick `player_name` - Kick player
+- /me `n` - Display nth magic effect
 - /m `monster_name` - Create a monster
 - /n `npc_name` - Create a NPC
-- /r - Destroy monster, NPC or item
-- /kick `player_name` - Kick player
-- /ban `player_name` - Ban player
-- /unban `player_name` - UnBan player
-- /ghost - Invisible
-- /me `n` - Display nth magic effect
 - /pe `n` - Display nth projectile effect
+- /r - Destroy monster, NPC or item
+- /t - Go to spawn
+- /town `town_name` - Go to town
+- /unban `player_name` - UnBan player
+- /up - Go up one floor
+- /w `waypoint_name` - Go to waypont
 - #b `message` - Broadcast
 - #d `message` - Channel broadcast
