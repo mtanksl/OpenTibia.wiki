@@ -13,10 +13,13 @@
 - /n `npc_name` - Create a NPC
 - /pe `n` - Display nth projectile effect
 - /r - Destroy monster, NPC or item
-- /t - Go to spawn
+- /t - Go to home town
+- /t `player_name` - Teleport player to home town
 - /town `town_name` - Go to town
 - /unban `player_name` - UnBan player
 - /up - Go up one floor
 - /w `waypoint_name` - Go to waypont
 - #b `message` - Broadcast
-- #d `message` - Channel broadcast
+- #c `message` - Channel broadcast
+- #d `message` - Channel broadcast anonymous
+- @`player_name_`@ `message` - Send message to player
