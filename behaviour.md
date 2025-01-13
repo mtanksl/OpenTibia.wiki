@@ -4,7 +4,7 @@ Every game object (item, monster, npc and player) can have some `Behaviour` atta
 
 # Example
 
-Let the monster talk something every 30 seconds (approximately).
+Let the monster talk something every 30 seconds.
 
 ```cs
 public class CreatureTalkBehaviour : Behaviour
@@ -26,13 +26,15 @@ public class CreatureTalkBehaviour : Behaviour
     {
         Creature creature = (Creature)GameObject;
 
-        DateTime lastTalk = DateTime.MinValue;
+        int ticks = 30000;
 
-        globalTick = Context.Server.EventHandlers.Subscribe<GlobalTickEventArgs>( (context, e) =>
+        globalTick = Context.Server.EventHandlers.Subscribe(GlobalTickEventArgs.Instance[creature.Id % GlobalTickEventArgs.Instance.Length], (context, e) =>
         {
-            if (DateTime.UtcNow >= lastTalk)
+            ticks -= e.Ticks;
+
+            if (ticks <= 0)
             {
-                lastTalk = DateTime.UtcNow.Add(TimeSpan.FromSeconds(30) );
+                ticks += 30000;
 
                 return Context.AddCommand(new ShowTextCommand(creature, talkType, Context.Server.Randomization.Take(sentences) ) );
             }
