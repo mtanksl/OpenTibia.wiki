@@ -42,6 +42,7 @@
 - void command.itemmove(Item item, IContainer toContainer, byte toIndex)
 - Item command.itemtransform(Item item, ushort openTibiaId, byte count)
 - void command.monstersay(Monster monster, string message)
+- void command.monsteryell(Monster monster, string message)
 - void command.npcsay(Npc npc, string message)
 - void command.npcsaytoplayer(Npc npc, Player player, string message)
 - void command.npctrade(Npc npc, Player player, object[] offers)

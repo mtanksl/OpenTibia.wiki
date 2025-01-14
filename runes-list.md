@@ -10,6 +10,7 @@
 - Sudden Death
 - Soulfire
 - Holy Missile
+- Paralyse
 - Poison Field
 - Poison Bomb
 - Poison Wall
