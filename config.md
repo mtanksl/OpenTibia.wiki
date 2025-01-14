@@ -97,14 +97,16 @@ server = {
 		...
 		accountmanager = {
 			enabled = true,
+			allowchangeplayername = true,
+			allowchangeplayergender = true,
 			accountname = "",
 			accountpassword = "",
 			playername = "Account Manager",
 			playerposition = { x = 915, y = 769, z = 6 },
 			playernewposition = { x = 921, y = 771, z = 6 },
 			worldname = "Cormaya",
-			ipaddress = "127.0.0.1",
-			port = 7172
+			ipaddress = IP_ADDRESS,
+			port = GAME_PORT
 		},
 		...
 	},
@@ -112,7 +114,7 @@ server = {
 }
 ```
 
-`accountname` is the account's name. `accountpassword` is the account's password. `playername` is the character's name. `playerposition` is the character's position (normally isolated from the main map). `playernewposition` is the newly created character's temple position. `worldname` is the world's name displayed in the character list. It is also used as the newly created character's world. `ipaddress` is the public game server IP address. `port` is the public game server port.
+`allowchangeplayername` enables or disables changing the character's name. `allowchangeplayergender` enables or disables changing the character's gender. Once changed, the outfits and addons will be migrated. `accountname` is the account's name. `accountpassword` is the account's password. `playername` is the character's name. `playerposition` is the character's position (normally isolated from the main map). `playernewposition` is the newly created character's temple position. `worldname` is the world's name displayed in the character list. It is also used as the newly created character's world. `ipaddress` is the public game server IP address. `port` is the public game server port.
 
 # To configure other gameplay settings
 
