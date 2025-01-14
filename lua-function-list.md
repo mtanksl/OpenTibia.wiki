@@ -107,8 +107,6 @@
 - void command.tileadditem(Tile tile, Item item)
 - Item command.tilecreateitem(Tile tile, ushort openTibiaId, byte count)
 - void command.tilecreateitemorincrement(Tile tile, ushort openTibiaId, byte count)
-- Item command.tilecreatemonstercorpse(Tile tile, MonsterMetadata metadata)
-- Item command.tilecreateplayercorpse(Tile tile, Player player)
 - Monster command.tilecreatemonster(Tile tile, string name)
 - Npc command.tilecreatenpc(Tile tile, string name)
 - void command.tileremovecreature(Tile tile, Creature creature)
