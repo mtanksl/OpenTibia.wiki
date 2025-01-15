@@ -2,6 +2,7 @@
 
 - /a `n` - Jump n tiles
 - /ban `player_name` - Ban player
+- /ban `ip_address` - Ban ip address
 - /c `player_name` - Teleport player
 - /down - Go down one floor
 - /ghost - Invisible
@@ -17,6 +18,7 @@
 - /t `player_name` - Teleport player to home town
 - /town `town_name` - Go to town
 - /unban `player_name` - UnBan player
+- /unban `ip_address` - UnBan ip address
 - /up - Go up one floor
 - /w `waypoint_name` - Go to waypont
 - #b `message` - Broadcast
