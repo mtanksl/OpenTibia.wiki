@@ -70,7 +70,7 @@ server = {
 		port = 7173,
 		public = {
 			servername = "MTOTS",
-			ipaddress = "",
+			ipaddress = "127.0.0.1",
 			port = 7171,
 			location = "",
 			url = "",
@@ -78,7 +78,8 @@ server = {
 			owneremail = "",
 			mapname = "map",
 			mapauthor = ""
-		}
+		},
+		rules = nil
 	},
 	...
 }
@@ -105,8 +106,8 @@ server = {
 			playerposition = { x = 915, y = 769, z = 6 },
 			playernewposition = { x = 921, y = 771, z = 6 },
 			worldname = "Cormaya",
-			ipaddress = IP_ADDRESS,
-			port = GAME_PORT
+			ipaddress = "127.0.0.1",
+			port = 7172
 		},
 		...
 	},
@@ -149,6 +150,8 @@ server = {
 			lootrate = 1,
 			moneyRate = 1,
 			experiencerate = 1.0,
+			magiclevelrate = 1.0,
+			skillrate = 1.0,
 			experiencestages = {
 				enabled = false,
 				levels = {
