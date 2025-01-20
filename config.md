@@ -129,9 +129,10 @@ server = {
 			privatenpcsystem = true,
 			learnspellfirst = false,
 			removechargesfrompotions = true,
-			removeweaponammunition = true,
 			removechargesfromrunes = true,
+			removeweaponammunition = true,
 			removeweaponcharges = true,
+			deathlosepercent = -1,
 			allowchangeoutfit = true,
 			hotkeyaimbotenabled = true,
 			showOnlineStatusInCharlist = false,
@@ -157,6 +158,11 @@ server = {
 				levels = {
 					{ minlevel = 1, maxlevel = 8, multiplier = 10.0 }
 				}
+			},
+			rooking = {
+				enabled = false,
+				experiencethreshold = 1500,
+				playernewposition = { x = 921, y = 771, z = 6 }
 			}
 		}
 		...
