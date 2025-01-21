@@ -1,5 +1,6 @@
 # In-game command list
 
+- /at `n` - Display nth animated text
 - /a `n` - Jump n tiles
 - /ban `ip_address` - Ban ip address
 - /ban `player_name` - Ban player
