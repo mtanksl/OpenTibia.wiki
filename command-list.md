@@ -15,6 +15,7 @@
 - /m `monster_name` - Create a monster
 - /n `npc_name` - Create a NPC
 - /pe `n` - Display nth projectile effect
+- /raid `raid_name` - Start raid
 - /r - Destroy monster, NPC or item
 - /t - Go to home town
 - /t `player_name` - Teleport player to home town
