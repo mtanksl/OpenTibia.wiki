@@ -38,8 +38,6 @@
 - void command.creatureupdateinvisible(Creature creature, bool invisible)
 - void command.creatureupdatelight(Creature creature, Light light)
 - void command.creatureupdateoutfit(Creature creature, Outfit baseOutfit, Outfit outfit)
-- void command.creatureupdatepartyicon(Creature creature, PartyIcon partyIcon)
-- void command.creatureupdateskullicon(Creature creature, SkullIcon skullIcon)
 - void command.creatureupdatespeed(Creature creature, ushort baseSpeed, ushort speed)
 - void command.creaturemove(Creature creature, Tile toTile)
 - void command.fluiditemupdatefluidtype(FluidItem fluidItem, FluidType fluidType)
