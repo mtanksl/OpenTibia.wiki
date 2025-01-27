@@ -12,7 +12,7 @@ I tried to implement the base Tibia's game mechanics on top of that. Controlling
 
 And on top of that, basic game actions, like, [gamemaster in-game commands](https://github.com/mtanksl/OpenTibia/wiki/command-list), [player in-game commands](https://github.com/mtanksl/OpenTibia/wiki/player-command-list), [spells](https://github.com/mtanksl/OpenTibia/wiki/spells-list), [runes](https://github.com/mtanksl/OpenTibia/wiki/runes-list), tools, etc.
 
-But there is still a lot to be done.
+But there is still a lot to be done. See [TODO.md](https://github.com/mtanksl/OpenTibia/blob/master/TODO.md) for more info.
 
 # How it works?
 
