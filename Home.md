@@ -2,7 +2,7 @@
 
 See [Config.lua](https://github.com/mtanksl/OpenTibia/wiki/config) to configure which database to use and to configure the login and game binding port.
 
-You can use [Sqlite database](https://github.com/mtanksl/OpenTibia/wiki/sqlite-database), [MySQL database](https://github.com/mtanksl/OpenTibia/wiki/mysql-database), [MSSQL database](https://github.com/mtanksl/OpenTibia/wiki/mssql-database) or [InMemory database](https://github.com/mtanksl/OpenTibia/wiki/inmemory-database) for test purposes.
+You can use [Sqlite database](https://github.com/mtanksl/OpenTibia/wiki/sqlite-database), [MySQL database](https://github.com/mtanksl/OpenTibia/wiki/mysql-database), [MSSQL database](https://github.com/mtanksl/OpenTibia/wiki/mssql-database), [PostgreSQL database](https://github.com/mtanksl/OpenTibia/wiki/postgresql-database) or [InMemory database](https://github.com/mtanksl/OpenTibia/wiki/inmemory-database) for test purposes.
 
 # What is done?
 
