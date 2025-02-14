@@ -43,3 +43,11 @@ You can use Lua scripts to extend any funcionality you want. See [NPC scripts](h
 You can also add some breakpoints and debug those Lua scripts using the ZeroBrane Studio IDE. See [How to debug scripts](https://github.com/mtanksl/OpenTibia/wiki/lua-how-to-debug) and [How to add autocomplete](https://github.com/mtanksl/OpenTibia/wiki/lua-how-to-add-autocomplete) for more info.
 
 See [Function list](https://github.com/mtanksl/OpenTibia/wiki/lua-function-list) for all binding functions available.
+
+# Support Us
+
+If you enjoy using open source projects and would like to support our work, consider making a donation! Your contributions help us maintain and improve the project. You can support us by sending Bitcoin to the following address:
+
+__Bitcoin Address:__ bc1qc2p79gtjhnpff78su86u8vkynukt8pmfnr43lf
+
+Thank you for your support! Every contribution, no matter the size, makes a difference.
