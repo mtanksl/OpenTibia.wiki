@@ -11,9 +11,9 @@ public class MonsterScript : GameObjectScript<Monster>
 {
     public override void Start(Monster monster)
     {
-        if (monster.Metadata.Sentences != null && monster.Metadata.Sentences.Length > 0)
+        if (monster.Metadata.Voices != null)
         {
-            Context.Server.GameObjectComponents.AddComponent(monster, new CreatureTalkBehaviour(TalkType.MonsterSay, monster.Metadata.Sentences) );
+            Context.Server.GameObjectComponents.AddComponent(monster, new MonsterTalkBehaviour(monster.Metadata.Voices) );
         }
     }
 

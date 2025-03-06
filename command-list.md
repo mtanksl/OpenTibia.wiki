@@ -28,4 +28,4 @@
 - #b `message` - Broadcast
 - #c `message` - Channel broadcast
 - #d `message` - Channel broadcast anonymous
-- @`player_name_`@ `message` - Send message to player
+- @`player_name`@ `message` - Send message to player

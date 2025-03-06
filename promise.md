@@ -4,7 +4,7 @@ Instead of using .NET's Task Parallel Library, I'll be using my own custom class
 
 # Why?
 
-For performance reasons and for simplicity. Promise is lighter and simpler. When a scheduled event is needed, it will be automatically dispatched to the server's `scheduler thread`. Once it expires, it will automatically dispatch all the actions to the main server's (single thread) `dispatcher thread`. We don't want to deal with concurrency problems, do we?
+For performance reasons and for simplicity. The Promise class is lighter and simpler. When a scheduled event is needed, it will be automatically dispatched to the server's `scheduler thread`. Once it expires, it will automatically dispatch all the actions to the main server's (single thread) `dispatcher thread`. We don't want to deal with concurrency problems, do we?
 
 # How to use
 

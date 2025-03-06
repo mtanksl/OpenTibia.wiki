@@ -30,19 +30,21 @@ public class PlayerLoginScripts : Script
 
 # Global events
 
-You can listen to some global events and react accordingly. 
+You can listen to some global events and react accordingly.
 
 `GlobalRealClockTickEventArgs` is fired every 1 minute.
 
 `GlobalTibiaClockTickEventArgs` is fired every 1 in-game minute (2.5 seconds).
 
-`GlobalTickEventArgs` is fired every 100 milliseconds (1 second per group using 10 groups) and can be used by NPCs and monsters to update its internal state. 
+`GlobalTickEventArgs` is fired every 100 milliseconds (1 second per 10 buckets) and can be used by players, NPCs and monsters to update its internal state.
+
+`GlobalDecayEventArgs` is fired every 250 milliseconds (1 second per 4 buckets) and can be used by items to update its internal state.
 
 `GlobalSpawnEventArgs` is fired every 10 seconds.
 
 `GlobalRaidEventArgs` is fired every 60 seconds.
 
-`GlobalEnvironmentLightEventArgs` is fired every 10 seconds. 
+`GlobalEnvironmentLightEventArgs` is fired every 10 seconds.
 
 `GlobalPingEventArgs` is fired every 10 seconds.
 

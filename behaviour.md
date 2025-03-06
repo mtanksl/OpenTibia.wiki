@@ -28,7 +28,7 @@ public class CreatureTalkBehaviour : Behaviour
 
         int ticks = 30000;
 
-        globalTick = Context.Server.EventHandlers.Subscribe(GlobalTickEventArgs.Instance[creature.Id % GlobalTickEventArgs.Instance.Length], (context, e) =>
+        globalTick = Context.Server.EventHandlers.Subscribe(GlobalTickEventArgs.Instance(creature.Id), (context, e) =>
         {
             ticks -= e.Ticks;
 

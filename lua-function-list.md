@@ -6,9 +6,11 @@
 - object getconfig(string file, string key)
 - string getfullpath(string relativePath)
 - void debugger.start()
+- void command.registerplugin(string nodeType, LuaTable parameters)
 - PromiseResult<object[]> command.waithandle()
 - object[] command.wait(PromiseResult<object[]> promise) block
 - void command.set(PromiseResult<object[]> promise, params object[] parameters)
+- void command.yield(Action callback)
 - void command.delay(int milliseconds) block
 - string command.delay(int milliseconds, Action callback)
 - void command.delay(GameObject gameObject, int milliseconds) block
@@ -19,10 +21,10 @@
 - bool command.canceleventhandler(string key)
 - string command.gameobjecteventhandler(GameObject eventSource, string eventName, Action<GameEventArgs> callback)
 - string command.gameobjecteventhandler(GameObject gameObject, GameObject eventSource, string eventName, Action<GameEventArgs> callback)
-- bool command.gameobjectcanceleventhandler(string key)
+- bool command.cancelgameobjecteventhandler(string key)
 - string command.positionaleventhandler(GameObject observer, string eventName, Action<GameEventArgs> callback)
 - string command.positionaleventhandler(GameObject gameObject, GameObject observer, string eventName, Action<GameEventArgs> callback)
-- bool command.positionalcanceleventhandler(string key)
+- bool command.cancelpositionaleventhandler(string key)
 - void command.containeradditem(Container container, Item item)
 - Item command.containercreateitem(Container container, ushort openTibiaId, byte count)
 - void command.containerremoveitem(Container container, Item item)

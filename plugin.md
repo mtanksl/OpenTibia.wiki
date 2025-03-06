@@ -27,6 +27,23 @@ end
 
 # Example 2
 
+Let's configure a new lua script handler for when the player uses the item 1740 (chest) using inline registration. Open `\mtanksl.OpenTibia.GameData\data\plugins\config.lua`.
+
+```lua
+plugins = {
+	actions = {
+		{ type = "PlayerUseItem", opentibiaid = 1740, onuseitem = function(player, item)
+	        print("Player " .. player.Name .. " used item " .. item.Id)
+	        return false
+        end },
+		...
+	},
+	...
+}
+```
+
+# Example 3
+
 Let's configure a new lua script handler for when the player uses the item 1740 (chest) using self registration. Create a new file at `\mtanksl.OpenTibia.GameData\data\plugins\scripts\[file].lua` (replace `[file]` with a file name) with the following code.
 
 ```lua
@@ -35,10 +52,10 @@ function onuseitem(player, item)
 	return false
 end
 
-registeractionsplayeruseitem(1740, onuseitem)
+registeractionsplayeruseitem(nil, nil, nil, 1740, onuseitem)
 ```
 
-# Example 3
+# Example 4
 
 Let's configure a new C# handler for Light Spell. Open `\mtanksl.OpenTibia.GameData\data\plugins\config.lua`.
 
@@ -81,7 +98,7 @@ public class LightSpellPlugin : SpellPlugin
 }
 ```
 
-# Example 4
+# Example 5
 
 Let's configure a new C# handler for Light Spell using self registration. Create a new file at `\mtanksl.OpenTibia.GameData\data\plugins\scripts\[file].lua` (replace `[file]` with a file name) with the following code.
 
@@ -143,4 +160,4 @@ Take a look at the project `mtanksl.OpenTibia.Plugins`. This is one example that
 
 The compiled plugin must be placed at `\mtanksl.OpenTibia.GameData\data\dlls\[pluginname]\[pluginname].dll` (replace `[pluginname]` with a plugin name).
 
-If not using self registration, the filename parameter in `\mtanksl.OpenTibia.GameData\data\plugins\config.lua` must have the following format `[classname], [pluginname]`  (replace `classname` with the full namespace plus class name and `[pluginname]` with the plugin name).
+If not using inline nor self registration, the filename parameter in `\mtanksl.OpenTibia.GameData\data\plugins\config.lua` must have the following format `[classname], [pluginname]`  (replace `classname` with the full namespace plus class name and `[pluginname]` with the plugin name).

@@ -11,12 +11,7 @@ public class NpcScript : GameObjectScript<Npc>
 {
     public override void Start(Npc npc)
     {
-        DialoguePlugin dialoguePlugin = Context.Server.Plugins.GetDialoguePlugin(npc.Name);
-
-        if (dialoguePlugin != null)
-        {
-            Context.Server.GameObjectComponents.AddComponent(npc, new NpcThinkBehaviour(dialoguePlugin, new RandomWalkStrategy(2) ) );
-        }
+        Context.Server.GameObjectComponents.AddComponent(npc, new SingleQueueNpcThinkBehaviour(new NpcWalkStrategy(2) ) );
     }
 
     public override void Stop(Npc npc)

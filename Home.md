@@ -8,11 +8,11 @@ You can use [Sqlite database](https://github.com/mtanksl/OpenTibia/wiki/sqlite-d
 
 A lot of the elementary stuff is implemented, such as Tibia and Open Tibia's file format interpreters (.dat, .otb, .otbm, .pic, .spr), TCP socket management for login and game servers, packets and communication protocol (with RSA, Xtea, Adler32), task scheduler thread, main game dispatcher thread, the base objects, the base structures, etc. 
 
-I tried to implement the base Tibia's game mechanics on top of that. Controlling the character (walking, turning, changing outfit, etc), interacting with other players (say, whisper, yell, direct chat, channels, private channel, rule violation channel, etc), interacting with the game world (look item, move item, rotate item, use item, use item with creature, use item with item, etc).
+I implemented the base Tibia's game mechanics on top of that. Controlling the character (walking, turning, changing outfit, etc), interacting with other players (say, whisper, yell, direct chat, channels, private channel, rule violation channel, etc), interacting with the game world (look item, move item, rotate item, use item, use item with creature, use item with item, etc).
 
 And on top of that, basic game actions, like, [gamemaster in-game commands](https://github.com/mtanksl/OpenTibia/wiki/command-list), [player in-game commands](https://github.com/mtanksl/OpenTibia/wiki/player-command-list), [spells](https://github.com/mtanksl/OpenTibia/wiki/spells-list), [runes](https://github.com/mtanksl/OpenTibia/wiki/runes-list), tools, etc.
 
-But there is still a lot to be done. See [TODO.md](https://github.com/mtanksl/OpenTibia/blob/master/TODO.md) for more info.
+But there is still some minor things to be done. See [TODO.md](https://github.com/mtanksl/OpenTibia/blob/master/TODO.md) for more info.
 
 # How it works?
 
