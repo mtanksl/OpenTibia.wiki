@@ -20,7 +20,7 @@ server = {
 }
 ```
 
-"7.72" and "8.74" are experimental
+"7.72" and "8.70" are experimental
 
 "8.60" is stable and recommended
 
