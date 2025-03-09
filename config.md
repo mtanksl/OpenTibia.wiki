@@ -2,6 +2,28 @@
 
 Edit the `\mtanksl.OpenTibia.GameData\data\server\config.lua` file to configure which database to use and to configure the login and game binding port.
 
+# To configure the client protocol
+
+```lua
+server = {
+	...
+	info = {
+		...
+		public = {
+			...
+			clientversion = "8.60",
+			...
+		}
+		...
+	},
+	...
+}
+```
+
+"7.72" and "8.74" are experimental
+
+"8.60" is stable and recommended
+
 # To configure the binding ports
 
 ```lua
