@@ -39,7 +39,7 @@
 - void command.creatureupdatehealth(Creature creature, int health)
 - void command.creatureupdateinvisible(Creature creature, bool invisible)
 - void command.creatureupdatelight(Creature creature, Light conditionLight)
-- void command.creatureupdateoutfit(Creature creature, Outfit baseOutfit, Outfit conditionOutfit, bool swimming, bool conditionStealth)
+- void command.creatureupdateoutfit(Creature creature, Outfit baseOutfit, Outfit conditionOutfit, bool swimming, bool conditionStealth, bool itemStealth, bool isMounted)
 - void command.creatureupdatespeed(Creature creature, int? conditionSpeed)
 - void command.creaturemove(Creature creature, Tile toTile)
 - void command.fluiditemupdatefluidtype(FluidItem fluidItem, FluidType fluidType)
