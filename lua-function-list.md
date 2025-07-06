@@ -3,6 +3,7 @@
 - void print(params object[] parameters)
 - string typeof(object obj)
 - object cast(object obj, string typeName)
+- object new(string typeName, params object[] args)
 - object getconfig(string file, string key)
 - string getfullpath(string relativePath)
 - void debugger.start()
