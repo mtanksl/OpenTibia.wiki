@@ -31,3 +31,12 @@
 - #d `message` - Channel broadcast anonymous
 - @`player_name`@ `message` - Send message to player
 - !commands - Show available gamemaster commands
+
+# Custom scripts
+
+- /cp - Set a checkpoint
+- /gc - Return to a checkpoint
+- /tp - Create a teleport
+- /tp `seconds` - Create a teleport that will disappear after n seconds
+- /poll `question` - Start the poll with a yes-no question
+- /endpoll - End the poll
