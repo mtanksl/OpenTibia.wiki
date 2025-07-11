@@ -4,6 +4,8 @@
   - [Using Sqlite database](https://github.com/mtanksl/OpenTibia/wiki/sqlite-database)
   - [Using MySQL database](https://github.com/mtanksl/OpenTibia/wiki/mysql-database)
   - [Using MSSQL database](https://github.com/mtanksl/OpenTibia/wiki/mssql-database)
+  - [Using PostgreSQL database](https://github.com/mtanksl/OpenTibia/wiki/postgresql-database)
+  - [Using Oracle database](https://github.com/mtanksl/OpenTibia/wiki/oracle-database)
   - [Using InMemory database](https://github.com/mtanksl/OpenTibia/wiki/inmemory-database)
 - What is done?
   - [Gamemaster in-game command list](https://github.com/mtanksl/OpenTibia/wiki/command-list)

@@ -39,7 +39,7 @@
 ## Checkpoint
 
 - /cp - Set a checkpoint
-- /gc - Return to a checkpoint
+- /gc `[player_name]` - Return to a checkpoint
 - /tp `[seconds]` - Create a teleport that will disappear after n seconds
 
 ## Poll
