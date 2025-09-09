@@ -20,7 +20,7 @@ server = {
 }
 ```
 
-"7.72", "8.70", "9.86" and "10.98" are experimental, which means they all work, but they haven't been fully implemented or tested
+"7.40", "7.72", "8.70", "9.86" and "10.98" are experimental, which means they all work, but they haven't been fully implemented or tested
 
 "8.60" is stable and recommended
 
